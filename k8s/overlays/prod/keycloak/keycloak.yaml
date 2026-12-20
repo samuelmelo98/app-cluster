@@ -10,7 +10,7 @@ spec:
   instances: 1
 
   # Imagem privada do GHCR
-  image: ghcr.io/samuelmelo98/mirror/quay.io/keycloak/keycloak:26.7.2
+  image: ghcr.io/samuelmelo98/string-keycloak:26.7.2-1.0.0
 
   # Credencial para baixar a imagem privada
   imagePullSecrets:
