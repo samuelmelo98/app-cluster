@@ -7,7 +7,7 @@ resources:
 namePrefix: string-api-
 
 replicas:
-  - count: 0
+  - count: 1
     name: app
 
 labels:
@@ -138,7 +138,7 @@ patches:
           # Desativado temporariamente durante o deploy
           # =================================================
           - name: OCR_ENABLED
-            value: "false"
+            value: "true"
 
           - name: OCR_ENGINE
             value: "quarkus"
@@ -147,10 +147,10 @@ patches:
           # OCR - KAFKA
           # =================================================
           - name: OCR_KAFKA_ENABLED
-            value: "false"
+            value: "true"
 
           - name: OCR_KAFKA_CONSUMER_ENABLED
-            value: "false"
+            value: "true"
 
           - name: KAFKA_BOOTSTRAP_SERVERS
             value: "kafka-cluster-kafka-bootstrap.prod.svc.cluster.local:9092"
